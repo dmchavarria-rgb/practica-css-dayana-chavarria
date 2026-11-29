@@ -337,3 +337,78 @@ footer {
   .tarjeta { width: 100%; margin: 10px 0; }
   .galeria img, .eventos-imagenes img { width: 100%; }
 }
+
+
+/* ===== NUEVA SECCION: RINCON DEL LECTOR ===== */
+
+#rincon {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.introduccion-rincon {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+}
+
+.tarjetas-rincon {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.tarjeta-rincon {
+    width: 280px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-rincon:hover {
+    transform: translateY(-8px);
+}
+
+.tarjeta-rincon img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.tarjeta-rincon h3 {
+    margin-top: 15px;
+}
+
+.tarjeta-rincon p {
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.frase-literaria {
+    margin-top: 35px;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.frase-literaria h3 {
+    font-size: 24px;
+}
+
+.frase-literaria p {
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .tarjeta-rincon {
+        width: 100%;
+    }
+
+    .introduccion-rincon {
+        font-size: 16px;
+    }
+}
+
